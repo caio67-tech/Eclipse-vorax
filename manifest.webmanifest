@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "Eclipse Vorax",
+  "short_name": "Eclipse Vorax",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#070a18",
+  "theme_color": "#070a18",
+  "description": "Eclipse Vorax — jogo para navegador com suporte offline."
+}
